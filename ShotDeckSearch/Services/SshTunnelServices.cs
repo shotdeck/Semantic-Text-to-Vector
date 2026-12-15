@@ -78,7 +78,7 @@ public class SshTunnelService : IHostedService, IDisposable
 
     private async Task RunLoopAsync(CancellationToken ct)
     {
-        var sshHost = _configuration["SshTunnel:SshHost"] ?? "35.89.51.60";
+        var sshHost = _configuration["SshTunnel:SshHost"] ?? "18.246.149.7";
         var sshPort = _configuration.GetValue<int?>("SshTunnel:SshPort") ?? 22;
         var sshUser = _configuration["SshTunnel:SshUser"] ?? "ec2-user";
         var sshKeyPath = _configuration["SshTunnel:SshKeyPath"] ?? @"D:\shotdeck\pem\db\shotdeck.pem";
