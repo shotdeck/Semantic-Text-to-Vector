@@ -36,9 +36,10 @@ stages:
         platform: '$(buildPlatform)'
         configuration: '$(buildConfiguration)'
 
-    - task: VSTest@2
+    - task: VSTest@3
       displayName: 'Run xUnit tests'
       inputs:
+        vsTestVersion: 'latest'
         platform: '$(buildPlatform)'
         configuration: '$(buildConfiguration)'
 
